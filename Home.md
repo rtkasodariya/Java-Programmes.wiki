@@ -1,9 +1,9 @@
 Welcome to the Java-Programmes wiki!
 
-### 
+### Java Programmes 
 
-1. Generic Class  
-2. Generic Interface  
+* Generic Class  
+* Generic Interface  
 
 
 ***
